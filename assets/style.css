@@ -425,6 +425,17 @@ a:hover{text-decoration-color:var(--accent)}
 }
 .prose blockquote p{margin:0;}
 .prose blockquote p + p{margin-top:.6em;}
+.prose blockquote ul{margin:.55em 0 0;padding-left:1.25em;}
+.prose blockquote ul li{margin:0 0 .55em;line-height:1.8;}
+.prose blockquote ul li:last-child{margin-bottom:0;}
+.prose blockquote.stat-quote{
+  background:var(--accent-tint-2);border:1px solid color-mix(in srgb,var(--accent) 24%,var(--rule));
+  border-left:3px solid var(--accent);border-radius:0 12px 12px 0;
+}
+.prose blockquote.stat-quote > p:first-child{
+  margin:0 0 8px;font-size:.78rem;font-weight:700;letter-spacing:.08em;color:var(--accent);
+}
+.prose blockquote.stat-quote strong{color:var(--accent-ink);}
 
 /* references */
 .prose ol.start-17{padding-left:2.4em;}

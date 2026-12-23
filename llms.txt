@@ -1,0 +1,37 @@
+# 바이올리니스트 김미리 (Violinist Miri Kim) — 연구 아카이브
+
+> 바이올린·음악 생체역학 독립 연구 아카이브. 저자 바이올리니스트 김미리(Violinist Miri Kim)가 공개 학술 문헌을 바탕으로 바이올린 연주 자세, 어깨받침, 연주자 건강을 정리한 문헌고찰과 쉬운 해설을 수록합니다. 모든 글은 독립 연구이며, 공개 초록·확인 가능한 본문·기관 리포지토리 자료만을 기준으로 하고 확인하지 못한 수치는 추정하지 않습니다.
+>
+> 사이트: https://violinist-miri.github.io/
+
+## 주요 문서
+
+- [아카이브 홈](https://violinist-miri.github.io/): 바이올리니스트 김미리(김미리, Miri Kim) 소개와 수록 글 목록.
+- [No. 01 정식 리포트 v1.0 — 바이올린 어깨받침 유무 및 높이가 상지 생체역학과 근활성도에 미치는 영향: 문헌고찰](https://violinist-miri.github.io/papers/shoulder-rest-biomechanics-v1.html): 1992~2024년 연구 16편을 검토한 독립 문헌고찰. 저자 바이올리니스트 김미리 (Miri Kim), 발행 2026-12-23, 버전 v1.0. 초록(한·영), 표 1~6, 주석, APA 7판 참고문헌 23편(DOI·URL 링크 포함).
+- [No. 01 쉬운 해설 — 어깨받침, 높을수록 편할까?](https://violinist-miri.github.io/guides/shoulder-rest-easy-guide.html): 위 리포트를 취미 연주자·학생·학부모·일반 독자를 위해 쉬운 말로 풀어 쓴 해설(약 6~7분). 용어 풀이, 핵심 수치, 현실 체크 4가지.
+
+## 인용
+
+- 김미리. (2026). 바이올린 어깨받침 유무 및 높이가 상지 생체역학과 근활성도에 미치는 영향: 문헌고찰 (v1.0, 독립 문헌고찰). https://violinist-miri.github.io/papers/shoulder-rest-biomechanics-v1.html
+
+## 저자
+
+- 바이올리니스트 김미리 (Violinist Miri Kim) — 바이올린·음악 생체역학 독립 연구자
+- 프로필 사진: https://violinist-miri.github.io/assets/miri-profile.jpg (흑백 포트레이트)
+
+## 주제
+
+- 바이올린 어깨받침(shoulder rest)의 유무·높이·유형
+- 경추·견부 운동학, 표면/근내 근전도(EMG), 악기 고정력, 주관적 편안함(VAS), 음향·음색
+- 연주 관련 근골격계 질환(PRMD), 턱받침(chinrest), 연주자 건강
+
+## 작성 원칙
+
+- 독립 문헌고찰(independent literature review)입니다.
+- 공개 초록·확인 가능한 본문·기관 리포지토리 자료만을 기준으로 하며, 확인하지 못한 수치는 추정하지 않습니다.
+- 개인의 통증·질환에 대한 진단이나 치료를 대신하지 않습니다.
+
+## 사이트 안내 파일
+
+- [robots.txt](https://violinist-miri.github.io/robots.txt)
+- [sitemap.xml](https://violinist-miri.github.io/sitemap.xml)

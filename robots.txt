@@ -1,0 +1,5 @@
+# 바이올리니스트 김미리 (Miri Kim) — 연구 아카이브
+User-agent: *
+Allow: /
+
+Sitemap: https://violinist-miri.github.io/sitemap.xml

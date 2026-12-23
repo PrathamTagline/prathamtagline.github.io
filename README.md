@@ -7,9 +7,11 @@
 
 ## 구성
 
-- `index.html` — 아카이브 홈 (No. 01 카드, **저서** — 부크크·Amazon KDP 책 링크, 소개)
-- `papers/shoulder-rest-biomechanics-v1.html` — No. 01 정식 리포트 v1.0 (목차, 인용 복사, PDF 인쇄)
-- `guides/shoulder-rest-easy-guide.html` — No. 01 쉬운 해설 (용어 풀이 카드, 핵심 수치 박스, 현실 체크 4가지)
+- `index.html` — 아카이브 홈 (No. 01 · No. 02 카드, **저서** — 부크크·Amazon KDP 책 링크, 소개)
+- `papers/shoulder-rest-biomechanics-v1.html` — No. 01 정식 리포트 v1.0 (목차, 인용 복사, PDF 인쇄, 4.5 저자의 관점)
+- `guides/shoulder-rest-easy-guide.html` — No. 01 쉬운 해설 (용어 풀이 카드, 핵심 수치 박스, 현실 체크 4가지, 저자 김미리의 생각)
+- `papers/shoulder-rest-acoustics-v1.html` — No. 02 정식 리포트 v1.0 (음향·공명·감쇠·음색, 4.6 저자의 관점)
+- `guides/shoulder-rest-acoustics-easy-guide.html` — No. 02 쉬운 해설 (용어 풀이 카드, 핵심 수치 박스, 현장 체크리스트 5가지, 세 가지 원칙, 저자 김미리의 생각)
 - `assets/style.css`, `assets/site.js`, `assets/favicon.svg`
 - `assets/miri-profile.jpg` — 바이올리니스트 김미리 흑백 포트레이트(1000×1480, 웹용 리사이즈), `assets/miri-profile-thumb.jpg` — 글 하단 저자 박스용 썸네일
 - `llms.txt`, `robots.txt`, `sitemap.xml`

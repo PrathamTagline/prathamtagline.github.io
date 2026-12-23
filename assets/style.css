@@ -234,6 +234,63 @@ a:hover{text-decoration-color:var(--accent)}
 .about-card .num{display:block;font-family:var(--serif);font-style:italic;color:var(--accent);font-size:.85rem;margin-bottom:8px;}
 
 /* --------------------------------------------------------------------------
+   Home — Books (저서)
+   -------------------------------------------------------------------------- */
+.books{max-width:var(--maxw);margin:0 auto;padding:0 var(--gutter) 92px;}
+.books-intro{
+  position:relative;margin:0 0 36px;padding:24px 30px 24px 66px;
+  background:var(--accent-tint-2);border:1px solid var(--rule);border-radius:14px;
+}
+.books-intro::before{
+  content:"\201C";position:absolute;left:22px;top:6px;
+  font-family:var(--serif);font-size:3.8rem;line-height:1;color:var(--accent);opacity:.4;
+}
+.books-intro .books-intro-kicker{
+  margin:0 0 4px;font-size:.68rem;font-weight:700;letter-spacing:.16em;color:var(--accent);
+}
+.books-intro .books-intro-line{
+  margin:0;font-family:var(--serif);font-size:clamp(1.1rem,1.8vw,1.32rem);line-height:1.72;
+  letter-spacing:-0.012em;color:var(--ink);text-wrap:balance;
+}
+.books-group + .books-group{margin-top:42px;}
+.books-group-head{
+  display:flex;align-items:baseline;justify-content:space-between;gap:8px 18px;flex-wrap:wrap;
+  margin:0 0 16px;padding-bottom:10px;border-bottom:1px dashed var(--rule);
+}
+.books-group-head h3{margin:0;font-family:var(--serif);font-size:1.16rem;font-weight:700;letter-spacing:-0.01em;}
+.books-group-head h3 .dot{color:var(--accent);margin:0 4px;}
+.books-group-head .books-author{margin:0;font-size:.8rem;letter-spacing:.03em;color:var(--muted);}
+.books-group-head .books-author strong{font-weight:600;color:var(--ink-2);}
+.book-grid{list-style:none;margin:0;padding:0;display:grid;gap:16px;grid-template-columns:repeat(2,minmax(0,1fr));}
+.book-grid--kdp{grid-template-columns:repeat(3,minmax(0,1fr));}
+.book-card{
+  display:flex;flex-direction:column;height:100%;
+  padding:22px 24px 20px;background:var(--paper);border:1px solid var(--rule);border-top:3px solid var(--accent);
+  border-radius:14px;box-shadow:var(--shadow-soft);
+  transition:box-shadow .18s ease,transform .18s ease;
+}
+.book-card:hover{transform:translateY(-2px);box-shadow:var(--shadow);}
+.book-kicker{
+  margin:0 0 8px;font-size:.7rem;font-weight:700;letter-spacing:.12em;line-height:1.5;color:var(--accent);
+}
+.book-kicker .book-spec{font-weight:500;letter-spacing:.02em;font-size:.75rem;color:var(--muted);margin-left:2px;}
+.book-title{
+  margin:0 0 8px;font-family:var(--serif);font-size:1.16rem;font-weight:700;line-height:1.46;
+  letter-spacing:-0.012em;color:var(--ink);text-wrap:balance;
+}
+.book-title a{color:inherit;text-decoration:none;}
+.book-title a:hover{color:var(--accent);}
+.book-meta{margin:0 0 16px;font-size:.82rem;line-height:1.65;color:var(--muted);}
+.book-link{
+  margin-top:auto;align-self:flex-start;display:inline-flex;align-items:center;gap:6px;
+  padding-bottom:2px;font-size:.86rem;font-weight:600;line-height:1.4;color:var(--accent);text-decoration:none;
+  border-bottom:1px solid color-mix(in srgb,var(--accent) 38%,transparent);
+}
+.book-link:hover{border-bottom-color:var(--accent);}
+.book-link .arr{font-weight:500;transition:transform .18s ease;}
+.book-link:hover .arr{transform:translateX(3px);}
+
+/* --------------------------------------------------------------------------
    Article hero (paper & guide)
    -------------------------------------------------------------------------- */
 .article-hero{max-width:var(--maxw);margin:0 auto;padding:58px var(--gutter) 30px;}
@@ -560,6 +617,7 @@ table.data-table{
   .entry-no{font-size:2.3rem;}
   .entry-kind{border-top:none;padding-top:0;max-width:none;}
   .about-grid{grid-template-columns:minmax(0,1fr);}
+  .book-grid--kdp{grid-template-columns:repeat(2,minmax(0,1fr));}
   .article-meta{grid-template-columns:repeat(2,minmax(0,1fr));}
 }
 @media (max-width:720px){
@@ -588,6 +646,11 @@ table.data-table{
   .bridge-banner .btn{width:100%;}
   .entry{padding:26px 20px;}
   .entry-actions .btn{flex:1 1 100%;}
+  .books{padding-bottom:72px;}
+  .books-intro{padding:20px 20px 20px 54px;}
+  .books-intro::before{left:16px;top:4px;font-size:3rem;}
+  .book-grid,.book-grid--kdp{grid-template-columns:minmax(0,1fr);}
+  .book-card{padding:20px 20px 18px;}
   .prose blockquote.key-summary{padding:20px 20px;font-size:1.03rem;}
   .prose pre{font-size:.75rem;padding:14px 16px;}
   .site-footer .inner{padding:30px var(--gutter) 38px;}
@@ -665,6 +728,13 @@ table.data-table{
   .entry-no{font-size:22pt;}
   .about-grid{grid-template-columns:repeat(3,minmax(0,1fr));}
   .about-card{break-inside:avoid;}
+  .books{padding:0 0 16pt;}
+  .books-intro{margin:0 0 12pt;padding:10pt 12pt 10pt 34pt;break-inside:avoid;}
+  .books-intro::before{left:12pt;top:2pt;font-size:28pt;}
+  .books-group + .books-group{margin-top:16pt;}
+  .book-grid{gap:7pt;}
+  .book-card{padding:10pt 12pt;box-shadow:none;break-inside:avoid;}
+  .book-title{font-size:11pt;}
   a[href^="http"]::after{content:"";}
 
   /* print-only header line */

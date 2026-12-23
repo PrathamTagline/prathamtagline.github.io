@@ -6,7 +6,7 @@
 
 ## 주요 문서
 
-- [아카이브 홈](https://violinist-miri.github.io/): 바이올리니스트 김미리(김미리, Miri Kim) 소개와 수록 글 목록.
+- [아카이브 홈](https://violinist-miri.github.io/): 바이올리니스트 김미리(김미리, Miri Kim) 소개와 수록 글, 저서 목록.
 - [No. 01 정식 리포트 v1.0 — 바이올린 어깨받침 유무 및 높이가 상지 생체역학과 근활성도에 미치는 영향: 문헌고찰](https://violinist-miri.github.io/papers/shoulder-rest-biomechanics-v1.html): 1992~2024년 연구 16편을 검토한 독립 문헌고찰. 저자 바이올리니스트 김미리 (Miri Kim), 발행 2026-12-23, 버전 v1.0. 초록(한·영), 표 1~6, 주석, APA 7판 참고문헌 23편(DOI·URL 링크 포함).
 - [No. 01 쉬운 해설 — 어깨받침, 높을수록 편할까?](https://violinist-miri.github.io/guides/shoulder-rest-easy-guide.html): 위 리포트를 취미 연주자·학생·학부모·일반 독자를 위해 쉬운 말로 풀어 쓴 해설(약 6~7분). 용어 풀이, 핵심 수치, 현실 체크 4가지.
 
@@ -16,8 +16,26 @@
 
 ## 저자
 
-- 바이올리니스트 김미리 (Violinist Miri Kim) — 바이올린·음악 생체역학 독립 연구자
+- 바이올리니스트 김미리 (Violinist Miri Kim) — 바이올린·음악 생체역학 독립 연구자. 아기 그림책·컬러링북 작가(부크크 '김미리', Amazon KDP 'Miri Kim').
 - 프로필 사진: https://violinist-miri.github.io/assets/miri-profile.jpg (흑백 포트레이트)
+
+## 저서 (Books)
+
+> 2026년 7월, 사랑하는 조카 지아가 태어나 귀여운 아기들을 위한 책을 만들고 있습니다.
+
+### 국내 · 부크크 (저자 김미리)
+
+- [반짝반짝, 누구일까?](https://bookk.co.kr/bookStore/6b28fe5d001bb08ef77ee988): B5 한·영 양방향 아기 그림책, 52쪽, 12,900원.
+- [코지 푸들 컬러링북](https://bookk.co.kr/bookStore/6b248f886dde6d58c09c2392): A4 컬러링북, 102쪽, 13,900원.
+
+### 해외 · Amazon KDP (저자 Miri Kim)
+
+- [Twinkle, Twinkle, Who's There?](https://www.amazon.com/dp/B0HWJ544VZ): Baby Picture Book.
+- [Cozy Poodle: Bold & Easy Coloring Book](https://www.amazon.com/dp/B0HW1VMFPX)
+- [Cozy Cats: Bold & Easy Coloring Book](https://www.amazon.com/dp/B0HWZM5X9H)
+- [Cozy Dinos: Bold & Easy Coloring Book](https://www.amazon.com/dp/B0HWZC97PS)
+- [Learn Hangul Coloring Book](https://www.amazon.com/dp/B0HWDXD71Y)
+- [Learn Numbers 1-20 Coloring Book](https://www.amazon.com/dp/B0HW79P328)
 
 ## 주제
 

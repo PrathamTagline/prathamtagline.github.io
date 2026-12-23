@@ -7,7 +7,7 @@
 
 ## 구성
 
-- `index.html` — 아카이브 홈 (No. 01 카드, 소개)
+- `index.html` — 아카이브 홈 (No. 01 카드, **저서** — 부크크·Amazon KDP 책 링크, 소개)
 - `papers/shoulder-rest-biomechanics-v1.html` — No. 01 정식 리포트 v1.0 (목차, 인용 복사, PDF 인쇄)
 - `guides/shoulder-rest-easy-guide.html` — No. 01 쉬운 해설 (용어 풀이 카드, 핵심 수치 박스, 현실 체크 4가지)
 - `assets/style.css`, `assets/site.js`, `assets/favicon.svg`

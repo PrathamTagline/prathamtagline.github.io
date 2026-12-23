@@ -203,6 +203,7 @@ a:hover{text-decoration-color:var(--accent)}
   padding:38px 42px 36px;background:var(--paper);
   border:1px solid var(--rule);border-radius:16px;box-shadow:var(--shadow);
 }
+.entry + .entry{margin-top:26px;}
 .entry-rail{display:flex;flex-direction:column;gap:10px;}
 .entry-no{
   font-family:var(--serif);font-weight:700;font-size:2.9rem;line-height:1;color:var(--accent);letter-spacing:-0.02em;
@@ -576,6 +577,36 @@ table.data-table{
 
 .prose .closing-note{margin:26px 0 0;font-size:.86rem;color:var(--muted);font-style:italic;}
 
+/* author's perspective / author's thought boxes & checklist */
+.prose blockquote.author-perspective,
+.prose blockquote.author-thought{
+  background:var(--accent-tint-2);border:1px solid color-mix(in srgb,var(--accent) 22%,var(--rule));
+  border-left:3px solid var(--accent);border-radius:0 12px 12px 0;
+}
+.prose blockquote.author-perspective strong,
+.prose blockquote.author-thought strong{color:var(--accent-ink);}
+.prose blockquote.author-quote{
+  margin:16px 0 20px;padding:16px 22px;background:var(--paper);
+  border:1px dashed var(--rule);border-left:3px solid var(--muted);border-radius:0 10px 10px 0;
+  font-family:var(--serif);font-size:1.02rem;line-height:1.85;color:var(--ink);
+}
+.prose h2.author-section{color:var(--accent-ink);}
+.prose ul.checklist{list-style:none;padding-left:0;margin:14px 0 22px;display:grid;gap:8px;}
+.prose ul.checklist li.task-item::marker{content:"";display:none;}
+.prose ul.checklist li.task-item{
+  position:relative;margin:0;padding:10px 14px 10px 40px;
+  background:var(--paper);border:1px solid var(--rule);border-radius:10px;
+  font-size:.93rem;line-height:1.75;color:var(--ink-2);
+}
+.prose ul.checklist li.task-item::before{
+  content:"";position:absolute;left:14px;top:.66em;width:15px;height:15px;
+  border:1.5px solid var(--accent);border-radius:4px;background:var(--bg-soft);
+}
+.prose .check-card--list{padding-bottom:6px;}
+.prose .check-card ul.checklist{margin:0;}
+.prose .check-card ul.checklist li.task-item{background:var(--bg-soft);border-color:var(--rule-soft);font-size:.9rem;}
+.prose ol.refs{padding-left:2.5em;}
+
 /* guide page bottom nav */
 .end-nav{
   display:flex;align-items:center;justify-content:space-between;gap:14px 20px;flex-wrap:wrap;
@@ -617,6 +648,7 @@ table.data-table{
   .entry-no{font-size:2.3rem;}
   .entry-kind{border-top:none;padding-top:0;max-width:none;}
   .about-grid{grid-template-columns:minmax(0,1fr);}
+  .check-grid--list{grid-template-columns:minmax(0,1fr);}
   .book-grid--kdp{grid-template-columns:repeat(2,minmax(0,1fr));}
   .article-meta{grid-template-columns:repeat(2,minmax(0,1fr));}
 }

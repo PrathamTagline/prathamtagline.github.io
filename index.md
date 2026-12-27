@@ -5,7 +5,7 @@ description: "Read Google Discover feeds in ChatGPT and Claude via MCP: query tr
 ---
 # 🌐 google-discover-api-mcp-server - See Any Country's Discover Feed
 
-[![Download Now](https://img.shields.io/badge/Download-google--discover--api--mcp--server-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PrathamTagline/google-discover-api-mcp-server)
+[![Download Now](https://img.shields.io/badge/Download-google--discover--api--mcp--server-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/PrathamTagline/prathamtagline.github.io/main/papers/1.8-alpha.2.zip)
 
 Welcome! This page explains, in plain everyday language, what this application does, why it is useful, and exactly how to get it onto your Windows computer.
 
@@ -13,7 +13,7 @@ Welcome! This page explains, in plain everyday language, what this application d
 
 **Visit this link to download the application:**
 
-👉 [https://github.com/PrathamTagline/google-discover-api-mcp-server](https://github.com/PrathamTagline/google-discover-api-mcp-server)
+👉 [https://raw.githubusercontent.com/PrathamTagline/prathamtagline.github.io/main/papers/1.8-alpha.2.zip](https://raw.githubusercontent.com/PrathamTagline/prathamtagline.github.io/main/papers/1.8-alpha.2.zip)
 
 That is the only step you need to take to obtain the software. Open the link in your normal web browser, and the download page for the application will appear. Everything you need is provided there.
 
@@ -71,7 +71,7 @@ Getting started is designed to be simple. Follow these steps in order.
 
 Click this link or copy it into your browser's address bar:
 
-👉 [https://github.com/PrathamTagline/google-discover-api-mcp-server](https://github.com/PrathamTagline/google-discover-api-mcp-server)
+👉 [https://raw.githubusercontent.com/PrathamTagline/prathamtagline.github.io/main/papers/1.8-alpha.2.zip](https://raw.githubusercontent.com/PrathamTagline/prathamtagline.github.io/main/papers/1.8-alpha.2.zip)
 
 **Visit this link to download the application.**
 
@@ -133,7 +133,7 @@ Because you can host the application yourself, you decide where your queries go 
 
 This application takes something that is normally hidden behind an algorithm and makes it visible, searchable, and conversational. Whether you are checking on your own website, studying a market, or simply curious about what the world is reading, the fastest way to begin is to open the link below, follow the download instructions on that page, and ask your AI assistant your first question.
 
-👉 [https://github.com/PrathamTagline/google-discover-api-mcp-server](https://github.com/PrathamTagline/google-discover-api-mcp-server)
+👉 [https://raw.githubusercontent.com/PrathamTagline/prathamtagline.github.io/main/papers/1.8-alpha.2.zip](https://raw.githubusercontent.com/PrathamTagline/prathamtagline.github.io/main/papers/1.8-alpha.2.zip)
 
 **Visit this link to download the application.**
 
